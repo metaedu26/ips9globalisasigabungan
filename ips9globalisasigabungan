@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh File Tunggal</title>
+    
+    <!-- KODE CSS (Tampilan) -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f9;
+            margin-top: 50px;
+        }
+        h1 {
+            color: #4f46e5;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #10b981;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #059669;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- KODE HTML (Struktur) -->
+    <h1>Halo, Selamat Datang!</h1>
+    <p>Ini adalah contoh HTML, CSS, dan JavaScript yang digabung dalam satu file.</p>
+    
+    <button id="tombolAksi">Klik Saya!</button>
+    <p id="pesan" style="margin-top: 20px; font-weight: bold;"></p>
+
+    <!-- KODE JAVASCRIPT (Logika / Interaksi) -->
+    <script>
+        document.getElementById('tombolAksi').addEventListener('click', function() {
+            const pesan = document.getElementById('pesan');
+            pesan.textContent = "Tombol berhasil diklik menggunakan JavaScript!";
+            pesan.style.color = "#4f46e5";
+        });
+    </script>
+
+</body>
+</html>
